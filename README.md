@@ -203,6 +203,14 @@ Si la ligne "Redémarrage en attente" apparaît avec Statut = "Action requise", 
 Pour questions ou support: contact@ayinedjimi-consultants.com
 
 
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
+
 ---
 
 <div align="center">
